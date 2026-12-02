@@ -76,3 +76,5 @@ cd ../storefront-web && bun run test && bun run build
 ## License
 
 MIT
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and verification.
