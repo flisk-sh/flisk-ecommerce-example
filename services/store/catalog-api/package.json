@@ -11,7 +11,7 @@
 		"lint:fix": "biome check . --write"
 	},
 	"dependencies": {
-		"hono": "^4.0.0",
+		"hono": "^4.13.23",
 		"@prisma/client": "7.10.1"
 	},
 	"devDependencies": {
