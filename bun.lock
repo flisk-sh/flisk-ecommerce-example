@@ -5,7 +5,7 @@
     "": {
       "name": "flisk-ecommerce-example",
       "devDependencies": {
-        "@flisk-sh/flisk": "1.4.78",
+        "@flisk-sh/flisk": "1.4.79",
       },
     },
     "services/store/catalog-api": {
@@ -144,7 +144,7 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.21.5", "", { "os": "win32", "cpu": "x64" }, "sha512-tQd/1efJuzPC6rCFwEvLtci/xNFcTZknmXs98FYDfGE4wP9ClFV98nyKrzJKVPMhdDnjzLhdUyMX4PsQAPjwIw=="],
 
-    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.78", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-kkHkwdxz92hTuI8f8yYgaz9cXWhjETHZ/23iAzifQRsiHgikw9iWqGTKE00F6wNOjgASmK+/Dai0myuYrXieQw=="],
+    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.79", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-v3TfEL5IH1gYcpbGMWJpopa7X46H+rVBwIEPTq6RSfw6KxPzlm2FJHKeEGDfOyxw+ltjXfLo9eryS1Q+cl89mw=="],
 
     "@hono/node-server": ["@hono/node-server@1.19.9", "", { "peerDependencies": { "hono": "^4" } }, "sha512-vHL6w3ecZsky+8P5MD+eFfaGTyCeOHUIFYMGpQGbrBTSmNNoxv0if69rEZ5giu36weC5saFuznL411gRX7bJDw=="],
 
