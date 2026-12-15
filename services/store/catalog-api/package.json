@@ -20,6 +20,6 @@
 		"typescript": "^5.7.2",
 		"vitest": "^1.6.0",
 		"@biomejs/biome": "^2.6.10",
-		"prisma": "7.5.0"
+		"prisma": "7.10.1"
 	}
 }
