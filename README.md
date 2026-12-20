@@ -1,8 +1,8 @@
 # Flisk Ecommerce Example (Vue + Hono)
 
-[![Uses Flisk CLI](https://img.shields.io/badge/Uses-Flisk%20CLI-blue?style=flat-square&logo=github)](https://github.com/flisk-sh/flisk)
+[![Uses Flisk CLI](https://img.shields.io/badge/Uses-Flisk%20CLI-blue?style=flat-square&logo=github)](https://github.com/flisk-sh/flisk-cli)
 
-A small, complete [Flisk](https://github.com/flisk-sh/flisk) project: a **Vue 3** storefront and a **Hono** catalog API, two resources of one `store` stack. It is the smallest example of opting into the Vue provider with `flisk resource --framework vue`.
+A small, complete [Flisk](https://github.com/flisk-sh/flisk-cli) project: a **Vue 3** storefront and a **Hono** catalog API, two resources of one `store` stack. It is the smallest example of opting into the Vue provider with `flisk resource --framework vue`.
 
 `storefront-web` (Vue + Vite + TypeScript) shows a product grid with search, a cart, and checkout. `catalog-api` (Hono on Bun, Postgres) serves products and creates orders, pricing them in integer cents and refusing to oversell. Products and orders are stored in Postgres: `catalog-api-migrator` runs the Prisma migrations and seeds the catalog once, and `catalog-api` starts after it. Stock sold stays sold across restarts.
 
@@ -23,7 +23,7 @@ Sold-out items (Brew Scale) can't be added, and checkout empties the cart. On a 
 
 > **Repository-pinned CLI (optional):** Run `bun install` from the repository root to install the version pinned in `package.json`. Use `bun run flisk:project` to initialize project config, `bun run flisk:dry-run` to preview startup, or `bun run flisk:up -- <stack>` to start a stack. The global npm and standalone binary installation paths remain available.
 
-Prerequisites: Docker running, [Tilt](https://docs.tilt.dev/install.html), [Bun](https://bun.sh/docs/installation) and the [Flisk CLI](https://github.com/flisk-sh/flisk#installation).
+Prerequisites: Docker running, [Tilt](https://docs.tilt.dev/install.html), [Bun](https://bun.sh/docs/installation) and the [Flisk CLI](https://github.com/flisk-sh/flisk-cli#installation).
 
 ```bash
 git clone https://github.com/flisk-sh/flisk-ecommerce-example.git
