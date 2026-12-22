@@ -5,7 +5,7 @@
     "": {
       "name": "flisk-ecommerce-example",
       "devDependencies": {
-        "@flisk-sh/flisk": "1.4.79",
+        "@flisk-sh/flisk": "1.4.86",
       },
     },
     "services/store/catalog-api": {
@@ -142,7 +142,7 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.25.12", "", { "os": "win32", "cpu": "x64" }, "sha512-alJC0uCZpTFrSL0CCDjcgleBXPnCrEAhTBILpeAp7M/OFgoqtAetfBzX0xM00MUsVVPpVjlPuMbREqnZCXaTnA=="],
 
-    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.79", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-v3TfEL5IH1gYcpbGMWJpopa7X46H+rVBwIEPTq6RSfw6KxPzlm2FJHKeEGDfOyxw+ltjXfLo9eryS1Q+cl89mw=="],
+    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.86", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-KT9Wawi0cKv66apE46xRvj9tI1Oqexkyf5E4mmiV1VSRdSlqPQqwpVhJm5kVctTosojJ+daAtGdXncvDq7kziA=="],
 
     "@jridgewell/resolve-uri": ["@jridgewell/resolve-uri@3.1.3", "", {}, "sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g=="],
 
