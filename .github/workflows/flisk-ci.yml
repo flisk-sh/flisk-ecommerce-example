@@ -90,7 +90,7 @@ jobs:
         working-directory: services/store/catalog-api-migrator
       - run: bun test
         working-directory: services/store/catalog-api
-      - run: bunx vitest run
+      - run: bun run test --run
         working-directory: services/store/storefront-web
 
   dependency-review:
