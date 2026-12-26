@@ -1,0 +1,24 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.md]
+trim_trailing_whitespace = false
+
+[*.star]
+indent_size = 4
+
+[services/**.{ts,vue,css}]
+indent_style = tab
+
+[services/**/{package,tsconfig}.json]
+indent_style = tab
+
+[services/store/catalog-api-migrator/**]
+indent_style = space
